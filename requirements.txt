@@ -1,0 +1,7 @@
+# Core project dependencies go here.
+# Keep this minimal; add only what the project actually needs.
+
+pytest>=7.0.0
+
+# Optional:
+# rich>=13.0.0  # for nicer CLI output and progress bars
